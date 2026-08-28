@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Privacy Policy - LumenNest</title>
+<style>
+    :root {
+        --primary: #6C63FF;
+        --primary-dark: #5548E0;
+        --text: #2D2D3A;
+        --text-light: #6B6B7B;
+        --bg: #FFFFFF;
+        --bg-soft: #F6F5FF;
+        --border: #ECEAF5;
+        --radius: 16px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        color: var(--text);
+        line-height: 1.75;
+        font-size: 15px;
+        background: var(--bg);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 0 80px;
+    }
+
+    /* Hero */
+    .hero {
+        background: linear-gradient(135deg, #6C63FF 0%, #8B83FF 60%, #B3ACFF 100%);
+        color: #fff;
+        padding: 48px 24px 40px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+    .hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 80% 20%, rgba(255,255,255,.25), transparent 40%);
+    }
+    .hero .logo {
+        width: 64px; height: 64px;
+        margin: 0 auto 16px;
+        background: rgba(255,255,255,.2);
+        border-radius: 18px;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 30px;
+        backdrop-filter: blur(4px);
+        position: relative; z-index: 1;
+    }
+    .hero h1 { font-size: 26px; font-weight: 700; letter-spacing: .3px; position: relative; z-index: 1; }
+    .hero .sub { margin-top: 8px; font-size: 14px; opacity: .92; position: relative; z-index:  ı1; }
+    .hero .sub { position: relative; z-index: 1; }
+
+    .effective {
+        display: inline-block;
+        margin-top: 14px;
+        font-size: 12px;
+        background: rgba(255,255,255,.2);
+        padding: 5px 14px;
+        border-radius: 20px;
+        position: relative; z-index: 1;
+    }
+
+    /* Content */
+    .content { padding: 8px 22px 0; }
+
+    .intro {
+        background: var(--bg-soft);
+        border-radius: var(--radius);
+        padding: 20px;
+        margin: 24px 0;
+        font-size: 14px;
+        color: var(--text-light);
+        border: 1px solid var(--border);
+    }
+
+    section { margin-top: 32px; }
+
+    .section-head {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 14px;
+    }
+    .section-num {
+        flex-shrink: 0;
+        width: 34px; height: 34px;
+        background: var(--primary);
+        color: #fff;
+        border-radius: 10px;
+        display: flex; align-items: center; justify-content: center;
+        font-weight: 700; font-size: 15px;
+    }
+    .section-head h2 {
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text);
+    }
+
+    p { margin-bottom: 12px; color: var(--text-light); font-size: 14px; }
+
+    ul { list-style: none; margin: 6px 0 12px; }
+    ul li {
+        position: relative;
+        padding: 7px 0 7px 22px;
+        font-size: 14px;
+        color: var(--text-light);
+        border-bottom: 1px dashed var(--border);
+    }
+    ul li:last-child { border-bottom: none; }
+    ul li::before {
+        content: "";
+        position: absolute;
+        left: 2px; top: 15px;
+        width: 7px; height: 7px;
+        background: var(--primary);
+        border-radius: 50%;
+    }
+
+    .highlight-box {
+        background: #FFF8E7;
+        border-left: 4px solid #F5A623;
+        border-radius: 0 var(--radius) var(--radius) 0;
+        padding: 14px 16px;
+        margin: 12px 0;
+        font-size: 13px;
+        color: #8A6D1F;
+    }
+
+    .table-wrap {
+        overflow-x: auto;
+        border-radius: var(--radius);
+        border: 1px solid var(--border);
+        margin: 12px 0;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 520px; }
+    th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+    th { background: var(--bg-soft); color: var(--text); font-weight: 600; }
+    td { color: var(--text-light); }
+    tr:last-child td { border-bottom: none; }
+
+    a { color: var(--primary); text-decoration: none; word-break: break-all; }
+    a:hover { text-decoration: underline; }
+
+    /* Contact card */
+    .contact-card {
+        background: linear-gradient(135deg, var(--bg-soft), #fff);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 22px;
+        margin: 28px 0 8px;
+        text-align: center;
+    }
+    .contact-card .icon { font-size: 34px; }
+    .contact-card h3 { font-size: 16px; margin: 8px 0 6px; }
+    .contact-card p { margin-bottom: 0; font-size: 13px; }
+    .contact-card .email {
+        display: inline-block;
+        margin-top: 10px;
+        font-weight: 600;
+        color: var(--primary);
+        font-size: 15px;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 30px 24px 0;
+        font-size: 12px;
+        color: #A0A0AE;
+    }
+    footer .brand { color: var(--primary); font-weight: 600; }
+
+    /* Collapsible (H5 friendly) */
+    details {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        margin-bottom: 12px;
+        overflow: hidden;
+    }
+    summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 16px 18px;
+        font-weight: 600;
+        font-size: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: var(--text);
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+        content: "+";
+        font-size: 22px;
+        color: var(--primary);
+        transition: transform .25s;
+    }
+    details[open] summary::after { content: "−"; }
+    .details-body { padding: 0 18px 18px; }
+
+    @media (max-width: 480px) {
+        .hero h1 { font-size: 22px; }
+        .section-head h2 { font-size: 16px; }
+        .page { padding-bottom: 60px; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root { --bg: #12121A; --text: #ECEAF5; --text-light: #A8A8BC; --bg-soft: #1E1E2E; --border: #2C2C40; }
+        body { background: var(--bg); }
+        .intro, .contact-card { background: var(--bg-soft); }
+        th { background: var(--bg-soft); }
+    }
+</style>
+</head>
+<body>
+<div class="page">
+
+    <!-- Hero -->
+    <div class="hero">
+        <div class="logo">🔒</div>
+        <h1>Privacy Policy</h1>
+        <div class="sub">LumenNest</div>
+        <span class="effective">Effective Date: August 29, 2026</span>
+    </div>
+
+    <div class="content">
+
+        <div class="intro">
+            Thank you for choosing <strong>LumenNest</strong> (the "<strong>App</strong>"). Your privacy is important to us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App and related services. Please read it carefully.
+        </div>
+
+        <!-- Accordion -->
+        <details open>
+            <summary>1. Information We Collect</summary>
+            <div class="details-body">
+                <p>We collect information to provide and improve our services. The types of information we may collect include:</p>
+                <ul>
+                    <li><strong>Personal Information:</strong> name, email address, account credentials, and profile details you provide when registering.</li>
+                    <li><strong>Usage Data:</strong> interactions with the App, feature usage, session duration, and crash logs.</li>
+                    <li><strong>Device Information:</strong> device model, operating system, unique device identifiers, and network information.</li>
+                    <li><strong>User Content:</strong> any content you create, upload, or store within the App.</li>
+                </ul>
+            </div>
+        </details>
+
+        <details open>
+            <summary>2. How We Use Your Information</summary>
+            <div class="details-body">
+                <p>We use the collected information for the following purposes:</p>
+                <ul>
+                    <li>To create and manage your account;</li>
+                    <li>To provide, operate, and maintain the App's core functionality;</li>
+                    <li>To improve, personalize, and optimize your experience;</li>
+                    <li>To communicate with you, including sending important notices and support responses;</li>
+                    <li>To detect, prevent, and address technical issues or security threats;</li>
+                    <li>To comply with applicable legal obligations.</li>
+                </ul>
+            </div>
+        </details>
+
+        <details open>
+            <summary>3. Legal Basis for Processing (for EEA Users)</summary>
+            <div class="details-body">
+                <p>If you are located in the European Economic Area (EEA), we process your personal data based on one or more of the following legal grounds:</p>
+                <ul>
+                    <li>Your <strong>consent</strong>;</li>
+                    <li>The necessity to perform a <strong>contract</strong> with you;</li>
+                    <li>Compliance with a <strong>legal obligation</strong>;</li>
+                    <li>Our <strong>legitimate interests</strong>, where these do not override your rights.</li>
+                </ul>
+            </div>
+        </details>
+
+        <details open>
+            <summary>4. Sharing and Disclosure</summary>
+            <div class="details-body">
+                <p>We do <strong>not</strong> sell your personal information. We may share information only in the following limited circumstances:</p>
+                <ul>
+                    <li>With <strong>service providers</strong> who assist us in operating the App (e.g., hosting, analytics), bound by confidentiality obligations;</li>
+                    <li>In connection with a <strong>business transfer</strong>, such as a merger or acquisition;</li>
+                    <li>When required by <strong>law</strong> or to protect our rights and the safety of users.</li>
+                </ul>
+            </div>
+        </details>
+
+        <details open>
+            <summary>5. Data Retention</summary>
+            <div class="details-body">
+                <p>We retain your personal information only for as long as necessary to fulfill the purposes described in this policy, unless a longer retention period is required by law. You may request deletion of your account and associated data at any time by contacting us.</p>
+            </div>
+        </details>
+
+        <details open>
+            <summary>6. Data Security</summary>
+            <div class="details-body">
+                <p>We implement appropriate technical and organizational measures to protect your information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.</p>
+                <div class="highlight-box">
+                    <strong>Note:</strong> You are responsible for keeping your account credentials confidential. Please notify us immediately if you suspect any unauthorized use of your account.
+                </div>
+            </div>
+        </details>
+
+        <details open>
+            <summary>7. Your Privacy Rights</summary>
+            <div class="details-body">
+                <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr><th>Right</th><th>Description</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Access</td><td>Request a copy of the personal data we hold about you.</td></tr>
+                            <tr><td>Correction</td><td>Request correction of inaccurate or incomplete data.</td></tr>
+                            <tr><td>Deletion</td><td>Request deletion of your personal data ("right to be forgotten").</td></tr>
+                            <tr><td>Portability</td><td>Request your data in a structured, machine-readable format.</td></tr>
+                            <tr><td>Objection</td><td>Object to certain types of processing, including marketing.</td></tr>
+                            <tr><td>Withdraw Consent</td><td>Withdraw consent at any time where processing is based on consent.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>To exercise any of these rights, please contact us using the details in Section 9.</p>
+            </div>
+        </details>
+
+        <details open>
+            <summary>8. Children's Privacy</summary>
+            <div class="details-body">
+                <p>The App is <strong>not intended for children under the age of 13</strong> (or the equivalent age in your jurisdiction). We do not knowingly collect personal information from children. If you believe we have inadvertently collected such information, please contact us immediately so we can take appropriate action.</p>
+            </div>
+        </details>
+
+        <details open>
+            <summary>9. Contact Us</summary>
+            <div class="details-body">
+                <div class="contact-card">
+                    <div class="icon">✉️</div>
+                    <h3>Privacy Questions or Requests</h3>
+                    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please reach out to us at:</p>
+                    <a class="email" href="mailto:osiscatatan@gmail.com">osiscatatan@gmail.com</a>
+                </div>
+            </div>
+        </details>
+
+        <details open>
+            <summary>10. Changes to This Policy</summary>
+            <div class="details-body">
+                <p>We may update this Privacy Policy from time to time. When we do, we will revise the "<strong>Effective Date</strong>" at the top of this page. Material changes will be communicated through the App or via email. Your continued use of the App after such changes constitutes acceptance of the updated policy.</p>
+            </div>
+        </details>
+
+    </div>
+
+    <footer>
+        <p>This Privacy Policy is governed by and construed in accordance with applicable laws.</p>
+        <p>© 2026 <span class="brand">LumenNest</span>. All rights reserved.</p>
+    </footer>
+
+</div>
+</body>
+</html>
